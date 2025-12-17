@@ -1,2 +1,3 @@
-# bellajar-github
-repo pertama saya
+# Belajar GitHub
+Ini repository pertama saya
+Saya masih pemula
